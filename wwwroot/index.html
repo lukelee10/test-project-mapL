@@ -5,6 +5,24 @@
     <title></title>
 </head>
 <body>
-    Hello World!
+    <h2>File Information</h2>
+    Welcome to the test project for MapLarge! This project is designed to demonstrate the functionality of a simple API that retrieves file information from a specified directory. The API is built using ASP.NET Core and provides endpoints to access file details based on the directory path provided in the request. You can test the API by sending GET requests to the appropriate endpoints, and it will return information about the files and subdirectories contained within the specified directory.
+
+    <div style="margin-top: 20px; margin-bottom: 20px;">
+    <input type="text" id="directory-input"
+        style="width: 90%;"
+        placeholder="Enter directory path" />
+    <br />
+    <button id="fetch-dir-info-btn"
+        onclick="fetchData(encodeURIComponent(document.getElementById('directory-input').value))">Fetch File Info</button>
+
+
+    </div>
+
+    <div id="file-info">Loading...</div>
+
+    <script src="script.js"></script>
+
+
 </body>
 </html>
